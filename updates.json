@@ -1,7 +1,18 @@
 {
   "addons": {
     "callibri-brief-pilot@callibriwork.local": {
-      "updates": []
+      "updates": [
+        {
+          "version": "0.8.8",
+          "update_link": "https://github.com/wint3rcreep/callibri-brief-updates/releases/download/v0.8.8/callibri-brief-firefox-0.8.8.xpi",
+          "update_hash": "sha256:af2bb926ca1a8883ba67d1ed505df7211e0d62ef82823fa2d03066b6adfb224b",
+          "applications": {
+            "gecko": {
+              "strict_min_version": "142.0"
+            }
+          }
+        }
+      ]
     }
   }
 }
